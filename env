@@ -1,0 +1,2 @@
+SECRET_KEY = 'django-insecure-(ohx=k%b9)i)^irv0cacecb9v7a7)mjxb=+x789flrsov-94bs'
+DATABASE_URL= 'postgresql://postgres.wvepeeooudxzjfkoiuri:ARBwGRbSnT2kHZax@aws-1-ap-south-1.pooler.supabase.com:5432/postgres'
